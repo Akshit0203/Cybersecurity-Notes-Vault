@@ -1,1 +1,0 @@
-![](../Attachments/chain13.pdf)
