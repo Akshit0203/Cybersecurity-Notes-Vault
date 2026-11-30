@@ -4,7 +4,7 @@ CTF Walkthroughs by TCM Security [Link](https://www.youtube.com/playlist?list=PL
 
 Search for "Hiring CTF" on medium 
 
-![611](Pasted%20image%2020260802095815.png)
+![611](attachments/Pasted%20image%2020260802095815.png)
 
 # Good Writeups : 
 
