@@ -11,7 +11,7 @@ AD CS is a Windows Server role that allows an organization to issue digital cert
 
 Think of a certificate as a digital identity card.
 
-![](Pasted%20image%2020261028113045.png)
+![](../2.%20Active%20Directory%20Chains/Attachments/Pasted%20image%2020261028113045.png)
 
 The security problem occurs when a certificate template is configured so that an ordinary user can obtain a certificate representing a more privileged account.
 
