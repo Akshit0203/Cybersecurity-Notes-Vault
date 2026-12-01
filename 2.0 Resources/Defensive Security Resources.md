@@ -161,6 +161,7 @@ Your real-world experience might conflict with CompTIA’s exact text-book defin
 ## Courses
 
 - [ ] TCM Security — Practical Phishing Campaigns
+- [ ] Hack Smarter Labs : Hands-On Phishing
 - [ ] **Evilginx Mastery** — Red Teamer course on Phishing and Reverse Proxies for MFA Bypass [Link](https://academy.breakdev.org/evilginx-mastery)
 - [ ] Linuxdroid — evilteam (Phishing)
 - [ ] Linuxdroid — blackwood (Social Engineering)
