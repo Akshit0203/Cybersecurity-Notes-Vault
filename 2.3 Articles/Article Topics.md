@@ -28,3 +28,7 @@ https://substack.com/@utkusen
 
 -------
 
+Cybersecurity content Ghost writing
+https://medusa0xf.com/
+
+---
