@@ -1,10 +1,17 @@
 
-# Courses :
+# Certification :
 
-- [x] Craw Security Cyber Forensics and Investigation
+- [x] EC Council CHFI (Computer Hacking Forensic Investigator)
+INE Security eCDFP Certified Digital Forensics Professional
+
+# Courses :
 
 TCM Security Introduction to Windows Forensics
 TCM Security Windows Evidence Acquisition and Triage
+
+Offline courses : 
+- [x] Craw Security Cyber Forensics and Investigation
+Hawk eye forensics [Link](https://hawkeyeforensic.com/event/computer-hacking-forensic-investigator/)
 
 
 redteamleaders : Digital Forensics & Incident Investigation
@@ -42,9 +49,3 @@ half of this skill is just _knowing the tools exist_. so. now you know.
 | ★ [CyberChef](https://gchq.github.io/CyberChef/)                               | the cyber swiss army knife. encodings, ciphers, hashing, the magic wand, all drag-and-drop. you'll use it daily. |
 | `binwalk`, `exiftool`, `steghide`, `zsteg`, `foremost`                         | the carving + stego starter kit. tiny terminal tools that save you constantly.                                   |
 | [Aperi'Solve](https://www.aperisolve.com/)                                     | throws a whole pile of stego tools at an image at once. a great panicky first move.                              |
-
-
-# Certification :
-
-- [x] EC Council CHFI (Computer Hacking Forensic Investigator)
-INE Security eCDFP Certified Digital Forensics Professional
