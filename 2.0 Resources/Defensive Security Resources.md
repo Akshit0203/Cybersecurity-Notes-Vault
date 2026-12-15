@@ -174,6 +174,7 @@ Your real-world experience might conflict with CompTIA’s exact text-book defin
 
 ## Certifications
 
+- [ ] Ine Security eCRA Certified Risk Analyst (eCRA)
 - [ ] [ISO/IEC 27001:2022 Lead Auditor — Mastermind Assurance](https://learn.mastermindassurance.com/courses/take/new-course/lessons/61109891-welcome)
 - [ ] CompTIA CASP+
 - [ ] ISC2 CISSP

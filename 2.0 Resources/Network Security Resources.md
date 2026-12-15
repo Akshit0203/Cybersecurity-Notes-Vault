@@ -65,6 +65,9 @@ Penetration Testing
 
 **Search all on LinkedIn learning also (watch everything you can)**
 
+CRAW Networking youtube channel (For CCNA)
+https://www.youtube.com/@crawnetworking/playlists
+
 **AppSecEngineer** – [Infrastructure Security](https://www.appsecengineer.com/learning-paths/infrastructure-security)
 
  - [x] Udemy CompTIA Network+ (N10-009) Jason DionBootcamp

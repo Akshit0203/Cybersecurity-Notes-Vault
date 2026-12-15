@@ -1,3 +1,17 @@
+### You tube Channels
+
+Hakista TV (Pinoy Hacker) [Link](https://www.youtube.com/@HakistaTV/videos)
+Muhammed Mustaqim (SDR) [Link](https://www.youtube.com/@Muhammed_Mustaqim/videos)
+Derek Jamison [Link](https://www.youtube.com/@MrDerekJamison/videos)
+cemaxecuter [Link](https://www.youtube.com/@cemaxecuter7783/videos)
+Noisy Hacker [Link](https://www.youtube.com/@noisyhacker/videos)
+sn0ren [Link](https://www.youtube.com/@sn0ren/videos)
+Rifky The Cyber [Link](https://www.youtube.com/@RifkyTheCyber/videos)
+Core Electronics [Link](https://www.youtube.com/@Core-Electronics/videos) (Goated)
+Talking Sasquach [Link](https://www.youtube.com/@TalkingSasquach/videos)
+
+
+
 ### TCM Security
 
 TCM has a beginner level course on IoT hacking and a complimentary hands-on IoT hacking certification if you're into that kind of thing.

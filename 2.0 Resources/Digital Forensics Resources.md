@@ -8,6 +8,7 @@ INE Security eCDFP Certified Digital Forensics Professional
 
 TCM Security Introduction to Windows Forensics
 TCM Security Windows Evidence Acquisition and Triage
+CYBER OCTOPUS Courses https://cyberoctopus.net/
 
 Offline courses : 
 - [x] Craw Security Cyber Forensics and Investigation
