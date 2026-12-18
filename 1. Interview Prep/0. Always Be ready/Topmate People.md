@@ -16,3 +16,4 @@ Search on Topmate for  your desired role [topmate | Search](https://topmate.io/s
 3. Pradeep Bhat (Security Engineering Manager @ Groww) ; [Topmate](https://topmate.io/pradeep_bhat) ; [Linkedin](https://www.linkedin.com/in/pradeeppbhat/)
 4. Raj Shah (Manager - Cloud Security@KPMG mumbai) ; [Topmate](https://topmate.io/programmedraj) ; [Linkedin](https://www.linkedin.com/in/programmedraj/)
 5. Rupender Singh - Senior Security Engineer @ Housing.com| Ex-Unacademy, Ex-Delhivery ; [Topmate](https://topmate.io/rupenderbauhtey) ; [Linkedin](https://www.linkedin.com/in/rupenderbauhtey/)
+6. Abhijeet Singh [Topmate](https://topmate.io/abhiunix) ; [Linkedin](https://www.linkedin.com/in/abhiunix/)
