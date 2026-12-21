@@ -5,6 +5,8 @@ Paper Draw : https://paperdraw.dev/
 
 - [ ] GeekforGeeks System Design Course - HLD, Scalability & Distributed Systems
 - [ ] Design Gurus (Grokking) [Link](https://www.designgurus.io/courses)
+- [ ] Grokking the Agentic System Design Interview [Link](https://www.designgurus.io/course/grokking-the-agentic-system-design-interview)
+- [ ] Grokking Agentic Design Patterns [Link](https://www.designgurus.io/course/grokking-agentic-design-patterns)
 
 - [ ] LeetCode's Interview Crash Course: System Design for Interviews and Beyond
 - [ ] ByteByteGo Generative AI System Design Interview

@@ -103,18 +103,22 @@ https://www.globalitsuccess.com/ (All)(ex. CompTIA , AWS)
 https://certizon.com/ (All)
 https://defcraft.academy/vouchers/ine (ine security , ex. eJPT , eCPPT ,etc. all)(also 3 month couse + vouchers all certs)
 
-# Exam Reports :
+# Reports :
 
 https://fsknockout.com/
 https://lokithewar.store/category
 https://cyberservices.store/
 darkforums(.)su or (.as) - people selling reports
 [DWService - remote access, remote administration, remote support](https://www.dwservice.net/en/home.html)
-# Exam dumps all :
+# Dumps :
 
 https://free-braindumps.com/
 [Exam dumps](https://www.allfreedumps.com/certs.html)
 https://open-exam-prep.com/practice/exams/technology
+
+# Books :
+
+EXPERT TRAINING.com
 
 # Websites :
 

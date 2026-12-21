@@ -14,6 +14,8 @@ Networking :
 Bitten tech you tube playlist
 https://www.youtube.com/watch?v=1uwkf7e3o0E&list=PLITTDLtD8szA
 
+his new linux also youtube vidoes
+
 ----
 
 OS : 
