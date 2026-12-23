@@ -1,3 +1,4 @@
+# Add the main notes vault folder in Windows Defender Exclusion
 # Re-installing/Fresh-Install : 
 
 check extensions settings
