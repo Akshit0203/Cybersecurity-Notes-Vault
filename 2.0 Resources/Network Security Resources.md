@@ -61,6 +61,10 @@ Penetration Testing
 
 # Core
 
+## You tube VIdeos :
+
+Internet Co-Creator: What He’d Change, Agent Swarms, Interplanetary Networks | Vint Cerf [Link](https://www.youtube.com/watch?v=F3NZJxrE3Fo)
+
 ## Courses :
 
 **Search all on LinkedIn learning also (watch everything you can)**
